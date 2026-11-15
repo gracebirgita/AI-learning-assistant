@@ -56,3 +56,6 @@ When you're done, type this in the terminal:
 ```bash stop.sh```
 
 <br>
+
+## License & Usage
+Copyright © 2026 Orbit. All Rights Reserved.

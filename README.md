@@ -57,5 +57,5 @@ When you're done, type this in the terminal:
 
 <br>
 
-## License & Usage
+## License & Usage : Non-commercial
 Copyright © 2026 Orbit. All Rights Reserved.
